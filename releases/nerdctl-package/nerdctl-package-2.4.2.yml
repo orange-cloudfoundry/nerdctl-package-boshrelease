@@ -1,0 +1,22 @@
+name: nerdctl-package
+version: 2.4.2
+commit_hash: ab203ab
+uncommitted_changes: true
+jobs:
+- name: nerdctl-package
+  version: d8fe336391caebb69d06cf4fd9fc4981575de57cb6712961d1c404b05a2a0333
+  fingerprint: d8fe336391caebb69d06cf4fd9fc4981575de57cb6712961d1c404b05a2a0333
+  sha1: sha256:1c184fd7f5d4abf335927d94dc8b32244c5ebe0543f5eeab6560ed085bfebcb1
+  packages:
+  - nerdctl
+packages:
+- name: nerdctl
+  version: 39e02d749c0b81dd137608da61d7be89dbd71708b2dd2787ca69a9f91c36d12a
+  fingerprint: 39e02d749c0b81dd137608da61d7be89dbd71708b2dd2787ca69a9f91c36d12a
+  sha1: sha256:7bdc9660164db7ebf298bc541139c3f264f5f4ebadeee1733fa4480a2e1f1e20
+  dependencies: []
+license:
+  version: cf0ca1fe65dee9607c7bb9460a3f20835e582cbb7f5b2c3625fba2e21d7e91b9
+  fingerprint: cf0ca1fe65dee9607c7bb9460a3f20835e582cbb7f5b2c3625fba2e21d7e91b9
+  sha1: sha256:c435d5eaa872c939cd97ad5a537c8ab2fdfc524185182daa0bde0b9309fcedb1
+no_compression: false
